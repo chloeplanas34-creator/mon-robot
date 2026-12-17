@@ -9,8 +9,8 @@
 .lb-projet { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.4fr; gap: 1.4rem; align-items: center; margin: 1.4rem 0; padding: 1.2rem; background: var(--panneau); border: 1px solid var(--trait); border-radius: .4rem; }
 .lb-projet > .lb-robot, .lb-scene { background: #f7f5ee; border-radius: .4rem; }
 .md-typeset .lb-projet h2 { margin: 0 0 .4rem; }
-.md-typeset .lb-fonctions { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; list-style: none; margin: 1rem 0; padding: 0; }
-.md-typeset .lb-fonctions li { margin: 0; padding: .9rem 1rem; background: var(--panneau); border-top: .25rem solid #f2b134; border-radius: .3rem; }
+.md-typeset ul.lb-fonctions:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; list-style: none; margin: 1rem 0 !important; padding: 0; }
+.md-typeset ul.lb-fonctions li { margin: 0 !important; padding: .9rem 1rem; background: var(--panneau); border-top: .25rem solid #f2b134; border-radius: .3rem; }
 .lb-fonctions strong { display: block; font-size: .95rem; }
 
 /* Simulateur */
@@ -27,8 +27,8 @@
 .lb-scene .lb-ligne { justify-content: center; }
 .md-typeset .lb-heure { margin: 0; font-size: 1.7rem; font-weight: 750; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .md-typeset .lb-message { margin: .6rem 0; padding: .6rem .8rem; min-height: 5em; border-left: .25rem solid #f2b134; background: var(--panneau); border-radius: .2rem; }
-.md-typeset .lb-journee { list-style: none; margin: .6rem 0; padding: 0; }
-.md-typeset .lb-journee li { display: flex; gap: .6rem; margin: 0; padding: .3rem .4rem; font-size: .78rem; border-bottom: 1px solid var(--trait); }
+.md-typeset .lb-journee { list-style: none; margin: .6rem 0 !important; padding: 0; }
+.md-typeset .lb-journee li { display: flex; gap: .6rem; margin: 0 !important; padding: .3rem .4rem; font-size: .78rem; border-bottom: 1px solid var(--trait); }
 .lb-journee b { font-variant-numeric: tabular-nums; }
 .lb-journee span { margin-left: auto; }
 .md-typeset .lb-journee li.lb-active { background: #f2b13433; }
@@ -51,3 +51,6 @@
 @media screen and (max-width: 60em) { .lb-corps, .lb-projet { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { #dailybot .lb-scene *, .lb-robot * { animation: none !important; } }
 @media print { #dailybot button { display: none; } }
+
+/* Boutons secondaires lisibles en mode sombre */
+[data-md-color-scheme="slate"] .md-typeset .lb-lien:not(:hover, :focus) { color: #6fd3cb; border-color: #6fd3cb; }

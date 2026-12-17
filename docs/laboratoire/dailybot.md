@@ -7,8 +7,8 @@ title: DailyBot, le robot du quotidien
 « Qu'est-ce que je dois faire, maintenant ? » DailyBot connaît la réponse. Posé sur ton bureau, il t'aide à organiser ta journée.
 
 [Essayer la simulation](#la-simulation){ .md-button .md-button--primary }
-[Voir les composants](dailybot-composants.md){ .md-button }
-[Le fabriquer](dailybot-fabrication.md){ .md-button }
+[Voir les composants](dailybot-composants.md){ .md-button .lb-lien }
+[Le fabriquer](dailybot-fabrication.md){ .md-button .lb-lien }
 
 ## Ce qu'il sait faire
 

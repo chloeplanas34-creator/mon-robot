@@ -25,7 +25,7 @@ Les prix marqués ✔ ont été relevés chez Gotronic le 17 décembre 2026. Les
 | Plaque à trous (breadboard) | 1 | Les branchements, sans souder | 4 € |
 | Fils mâle-mâle et mâle-femelle | 20 de chaque | Les liaisons | 5 € |
 | Boîte en carton | 1 | Le corps | récupération |
-| **Total** | | | **environ 51 €** |
+| **Total** | | | **environ 51&nbsp;€** |
 
 Sans la carte ni le câble, compte **environ 36 €**. Vérifie toujours le prix avant de commander.
 
