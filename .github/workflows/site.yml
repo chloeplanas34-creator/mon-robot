@@ -23,6 +23,10 @@ jobs:
         with:
           fqbn: arduino:avr:uno
           sketch-paths: "- arduino"
+          libraries: |
+            - name: Servo
+            - name: RTClib
+            - name: LiquidCrystal I2C
 
   build:
     name: Générer le site

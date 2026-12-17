@@ -1,0 +1,53 @@
+/* Le laboratoire robotique. Toutes les classes commencent par « lb- ». */
+.lb-robot { display: block; width: 100%; height: auto; }
+.lb-robot .lb-lcd text { font-family: Consolas, "Roboto Mono", Menlo, monospace; font-size: 28px; font-weight: 700; fill: #1b3310; white-space: pre; }
+.lb-robot .lb-bouton text { font-family: inherit; font-size: 18px; font-weight: 700; fill: #fff; }
+.lb-yeux { fill: #2aa9a1; opacity: .45; }
+.lb-bras { transform-box: view-box; transform-origin: 469px 168px; }
+
+/* Cartes */
+.lb-projet { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.4fr; gap: 1.4rem; align-items: center; margin: 1.4rem 0; padding: 1.2rem; background: var(--panneau); border: 1px solid var(--trait); border-radius: .4rem; }
+.lb-projet > .lb-robot, .lb-scene { background: #f7f5ee; border-radius: .4rem; }
+.md-typeset .lb-projet h2 { margin: 0 0 .4rem; }
+.md-typeset .lb-fonctions { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; list-style: none; margin: 1rem 0; padding: 0; }
+.md-typeset .lb-fonctions li { margin: 0; padding: .9rem 1rem; background: var(--panneau); border-top: .25rem solid #f2b134; border-radius: .3rem; }
+.lb-fonctions strong { display: block; font-size: .95rem; }
+
+/* Simulateur */
+#dailybot { margin: 1rem 0 2rem; scroll-margin-top: 3rem; }
+#dailybot button { font: inherit; font-size: .76rem; font-weight: 600; min-height: 2.2rem; padding: .35rem .8rem; border-radius: .3rem; border: 1px solid #0f5f5c; background: #fff; color: #0b4a47; cursor: pointer; }
+#dailybot button:hover:not(:disabled), #dailybot button[aria-pressed="true"], #dailybot button.lb-fort { background: #0f5f5c; color: #fff; }
+#dailybot button:disabled { opacity: .5; cursor: not-allowed; }
+#dailybot :is(button, input, select, summary, textarea):focus-visible { outline: 3px solid #f2b134; outline-offset: 2px; }
+.lb-corps { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+.lb-scene { padding: .8rem; border: 1px solid var(--trait); color: #1d2b2a; }
+.lb-scene .lb-bouton { cursor: pointer; }
+.lb-scene .lb-bouton:hover rect { stroke: #f2b134; stroke-width: 5; }
+.lb-ligne { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .6rem 0; }
+.lb-scene .lb-ligne { justify-content: center; }
+.md-typeset .lb-heure { margin: 0; font-size: 1.7rem; font-weight: 750; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.md-typeset .lb-message { margin: .6rem 0; padding: .6rem .8rem; min-height: 5em; border-left: .25rem solid #f2b134; background: var(--panneau); border-radius: .2rem; }
+.md-typeset .lb-journee { list-style: none; margin: .6rem 0; padding: 0; }
+.md-typeset .lb-journee li { display: flex; gap: .6rem; margin: 0; padding: .3rem .4rem; font-size: .78rem; border-bottom: 1px solid var(--trait); }
+.lb-journee b { font-variant-numeric: tabular-nums; }
+.lb-journee span { margin-left: auto; }
+.md-typeset .lb-journee li.lb-active { background: #f2b13433; }
+
+#dailybot[data-etat="rappel"] .lb-scene .lb-yeux, #dailybot[data-etat="habitude"] .lb-scene .lb-yeux { opacity: 1; animation: lb-cligne .8s steps(2, jump-none) infinite; }
+#dailybot[data-etat="guide"] .lb-scene .lb-yeux, #dailybot[data-etat="message"] .lb-scene .lb-yeux { opacity: 1; }
+#dailybot .lb-bras.lb-salue { animation: lb-salue 1.3s ease-in-out; }
+@keyframes lb-cligne { from { opacity: 1; } to { opacity: .15; } }
+@keyframes lb-salue { 0%, 100% { transform: none; } 20%, 60% { transform: rotate(-150deg); } 40%, 80% { transform: rotate(-100deg); } }
+
+/* Éditeur de journée */
+#dailybot :is(input:not([type="checkbox"]), select, textarea) { box-sizing: border-box; width: 100%; min-height: 2.2rem; padding: .3rem .5rem; font: inherit; font-size: .8rem; color: #1d2b2a; background: #fff; border: 1px solid #7b8785; border-radius: .2rem; color-scheme: light; }
+.lb-reglages { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem; }
+#dailybot label { display: block; font-size: .76rem; font-weight: 600; }
+.lb-activite { margin: .9rem 0; padding: .7rem .9rem .9rem; border: 1px solid var(--trait); border-radius: .3rem; }
+.lb-activite legend { padding: 0 .4rem; font-weight: 700; font-size: .8rem; }
+.lb-etapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .5rem; margin: .6rem 0; }
+#dailybot textarea { font-family: var(--md-code-font-family, monospace); font-size: .68rem; line-height: 1.5; height: 17rem; white-space: pre; background: #10201f; color: #d9f5ea; }
+
+@media screen and (max-width: 60em) { .lb-corps, .lb-projet { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { #dailybot .lb-scene *, .lb-robot * { animation: none !important; } }
+@media print { #dailybot button { display: none; } }

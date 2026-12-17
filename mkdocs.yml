@@ -42,9 +42,11 @@ theme:
 extra_css:
   - assets/robot.css
   - assets/atelier.css
+  - assets/laboratoire.css
 extra_javascript:
   - assets/robot.js
   - assets/atelier.js
+  - assets/laboratoire.js
 
 plugins:
   - search:
@@ -95,6 +97,11 @@ nav:
       - Défis bonus: bonus.md
       - Sites utiles: ressources.md
       - Crédits des photos: credits.md
+  - Le laboratoire robotique:
+      - laboratoire/index.md
+      - DailyBot, le découvrir: laboratoire/dailybot.md
+      - DailyBot, les composants: laboratoire/dailybot-composants.md
+      - DailyBot, le fabriquer: laboratoire/dailybot-fabrication.md
 
 validation:
   links:
