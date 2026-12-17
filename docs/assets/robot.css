@@ -37,7 +37,7 @@
 .progression span { display: block; height: 100%; background: #f2b134; }
 .entete dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .6rem 1.2rem; margin: 0; }
 .entete dt { font-weight: 700; }
-.entete dd { margin: 0; }
+.md-typeset .entete dd { margin: 0; }
 
 /* Boutons */
 .imprimer, .commandes button {
@@ -54,6 +54,9 @@
 .schema text { font-family: inherit; fill: #1d2b2a; }
 .schema svg > text, .schema .piece text, .schema svg > g > text { font-size: 17px; }
 .schema [font-size="15"] text { font-size: 15px; }
+.schema svg > .grand text { font-size: 22px; }
+.defile { overflow-x: auto; }
+@media screen and (max-width: 44em) { [data-cablage] .defile svg { min-width: 36rem; max-height: none; } [data-cablage] .defile:has(.grand) svg { min-width: 0; } }
 .md-typeset .schema figcaption { max-width: 34rem; margin: .7rem auto 0; font-style: normal; font-size: .76rem; color: #1d2b2a; }
 .commandes { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .7rem; font-size: .8rem; }
 .commandes input[type="range"] { width: 14rem; max-width: 100%; vertical-align: middle; accent-color: #0f5f5c; height: 2rem; }
@@ -122,6 +125,7 @@
 /* Cases à cocher plus faciles à toucher */
 .md-typeset .task-list-item { padding: .15rem 0; }
 .md-typeset .task-list-control { cursor: pointer; }
+.md-typeset [type=checkbox]:not(:checked) + .task-list-indicator::before { -webkit-mask-image: none; mask-image: none; background: transparent; border: 2px solid currentColor; border-radius: .2rem; box-sizing: border-box; }
 
 @media (prefers-reduced-motion: reduce) {
   .schema *, .schema { animation: none !important; transition: none !important; }

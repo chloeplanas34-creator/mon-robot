@@ -42,7 +42,7 @@ Une panne, c'est normal. Tous les constructeurs de robots en ont. Cherche calmem
 
 ## Demander de l'aide
 
-Le [forum Arduino en français](https://forum.arduino.cc/c/international/francais/33) répond volontiers aux débutants. Donne toujours :
+Le [forum Arduino en français](https://forum.arduino.cc/c/international/francais/49) répond volontiers aux débutants. Donne toujours :
 
 - ce que tu voulais faire, et ce qui se passe à la place ;
 - une photo nette de ton câblage ;
