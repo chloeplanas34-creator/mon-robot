@@ -10,11 +10,16 @@ Tu n'as jamais fait d'électronique ni de programmation ? C'est parfait. Ce guid
 --8<-- "includes/schemas/accueil.html"
 
 [Commencer l'étape 1](etapes/1-comprendre.md){ .md-button .md-button--primary }
+[Essayer l'atelier virtuel](atelier.md){ .md-button }
 [Voir les pièces à acheter](pieces.md){ .md-button }
 
 ## Ce que ton robot saura faire
 
 Il avance tout seul. Quand un obstacle est à moins de 20 cm, il s'arrête, recule et tourne. Puis il repart.
+
+## Entraîne-toi d'abord à l'écran
+
+Dans l'[atelier virtuel](atelier.md), tu montes, tu câbles et tu fais rouler le robot sans aucune pièce. Les erreurs ne coûtent rien.
 
 ## Le parcours
 

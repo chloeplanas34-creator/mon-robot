@@ -25,6 +25,10 @@ Ton robot va pouvoir « voir » ce qui est devant lui.
 
 ## 2. Brancher les 4 fils
 
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/hc-sr04-face.webp" alt="Capteur HC-SR04 vu de face, avec les broches Vcc, Trig, Echo et GND" loading="lazy"><figcaption>Les noms Vcc, Trig, Echo et GND sont imprimés au-dessus des broches.</figcaption></figure>
+</div>
+
 --8<-- "includes/schemas/cablage-capteur.html"
 
 1. Noir : GND du capteur → GND de la carte.

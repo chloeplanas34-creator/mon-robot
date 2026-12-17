@@ -28,6 +28,11 @@ Un programme Arduino s'écrit dans un logiciel gratuit : l'IDE Arduino.
 3. Dans le logiciel, ouvre **Outils**, puis **Type de carte**, et choisis **Arduino Uno**.
 4. Ouvre **Outils**, puis **Port**. Choisis celui qui apparaît quand la carte est branchée.
 
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/cable-usb.webp" alt="Câble USB avec une prise plate et une prise carrée" loading="lazy"><figcaption>La prise carrée va dans la carte, la plate dans l'ordinateur.</figcaption></figure>
+<figure><img src="../../assets/photos/uno.webp" alt="Carte Arduino Uno vue en biais" loading="lazy"><figcaption>La prise USB de la carte est le bloc en métal.</figcaption></figure>
+</div>
+
 <div class="photo">La carte branchée à l'ordinateur, lumière allumée.</div>
 
 ## Envoyer le programme

@@ -12,6 +12,12 @@ Voici comment les pièces s'empilent.
 
 --8<-- "includes/schemas/eclate.html"
 
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/robot-exemple.webp" alt="Robot à quatre roues avec une plaque en bois et des moteurs jaunes" loading="lazy"><figcaption>Un robot du même genre, avec 4 roues. Le tien en a 2, plus une roue folle. Repère les moteurs jaunes sous la plaque.</figcaption></figure>
+</div>
+
+Tu peux t'entraîner à poser les pièces dans l'[atelier virtuel](../atelier.md).
+
 Chaque kit est un peu différent. Garde la notice du tien à côté de toi. L'ordre ci-dessous reste le même.
 
 !!! danger "Pas de piles maintenant"
@@ -35,6 +41,12 @@ Chaque moteur a deux petites languettes en métal. Il faut un fil sur chacune : 
 !!! jeunes "Pour les plus jeunes"
     Le fer dépasse 300 °C. Fais cette partie avec un adulte. Lis d'abord les [règles de soudure](../securite.md#la-soudure).
 
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/denuder.webp" alt="Fil électrique serré dans une pince à dénuder" loading="lazy"><figcaption>La pince à dénuder coupe le plastique, pas le métal.</figcaption></figure>
+<figure><img src="../../assets/photos/fer-a-souder.webp" alt="Fer à souder jaune dans son support" loading="lazy"><figcaption>Le fer reste dans son support entre deux soudures.</figcaption></figure>
+<figure><img src="../../assets/photos/moteur-detail.webp" alt="Gros plan sur le bout du moteur" loading="lazy"><figcaption>Le bout du moteur. Les languettes en métal sont sur les côtés.</figcaption></figure>
+</div>
+
 <div class="photo video">Dénuder un fil, puis le souder sur la languette du moteur (avec sous-titres).</div>
 
 ## 2. Fixer les moteurs
@@ -56,6 +68,10 @@ Chaque moteur a deux petites languettes en métal. Il faut un fil sur chacune : 
 Dans ce guide, la roue folle et le capteur sont à l'**avant**. Ton kit prévoit l'inverse ? Ce n'est pas grave. Place le capteur du côté que tu choisis comme avant.
 
 ## 4. Mettre les roues
+
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/roue-axe.webp" alt="Intérieur d'une roue jaune, avec un trou à deux côtés plats" loading="lazy"><figcaption>Le trou a deux côtés plats, comme l'axe du moteur.</figcaption></figure>
+</div>
 
 1. Aligne le trou de la roue avec l'axe du moteur.
 2. Pousse bien droit, sans forcer sur le moteur.

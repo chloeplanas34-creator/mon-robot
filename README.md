@@ -12,6 +12,8 @@ Les textes sont des fichiers Markdown dans `docs/`. Sur GitHub, ouvre un fichier
 | --- | --- |
 | `docs/` | Les pages du site |
 | `docs/etapes/` | Les 8 étapes. Objectif, durée et matériel sont en haut de chaque fichier |
+| `docs/assets/atelier.js` | L'atelier virtuel |
+| `docs/assets/photos/` | Les photos. Auteurs et licences : `docs/credits.md` |
 | `arduino/` | Les programmes du robot, affichés automatiquement sur le site |
 | `includes/schemas/` | Les schémas animés |
 | `includes/bulles.md` | Les bulles d'aide des mots techniques |

@@ -1,0 +1,83 @@
+/* Atelier virtuel */
+#atelier { margin: 1rem 0 2rem; scroll-margin-top: 3rem; }
+.at-onglets { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .8rem; }
+.at-mode { font-size: .76rem; margin-left: auto; cursor: pointer; padding: .4rem 0; }
+#atelier button { font: inherit; font-size: .76rem; font-weight: 600; min-height: 2.2rem; padding: .35rem .8rem; border-radius: .3rem; border: 1px solid #0f5f5c; background: #fff; color: #0b4a47; cursor: pointer; }
+#atelier button:hover:not(:disabled), #atelier button[aria-pressed="true"], #atelier button.at-fort { background: #0f5f5c; color: #fff; }
+#atelier button:disabled { opacity: .5; cursor: not-allowed; }
+#atelier :is(button, input, a, summary):focus-visible { outline: 3px solid #f2b134; outline-offset: 2px; }
+
+.at-corps { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(17rem, 1fr); gap: 1.2rem; align-items: start; }
+.at-scene { background: #f7f5ee; border: 1px solid var(--trait); border-radius: .4rem; overflow: auto; }
+.at-scene svg { display: block; width: 100%; height: auto; }
+.at-scene canvas { display: block; width: 100%; height: auto; touch-action: none; }
+.at-panneau { position: sticky; top: 3rem; max-height: calc(100vh - 4rem); overflow-y: auto; padding: 2px .4rem 1rem 2px; }
+.md-typeset .at-panneau h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
+.md-typeset .at-panneau h3 { margin: 1.2rem 0 .4rem; font-size: .9rem; }
+.md-typeset .at-panneau p { margin: .5rem 0; }
+.at-panneau .commandes { justify-content: flex-start; }
+.md-typeset .at-compte { font-weight: 700; }
+.md-typeset .at-petit, .md-typeset .at-lien { font-size: .76rem; }
+
+.md-typeset .at-annonce { margin: .6rem 0; padding: .6rem .8rem; border-left: .25rem solid #2c62b8; background: var(--panneau); border-radius: .2rem; }
+.md-typeset .at-annonce:empty { display: none; }
+.at-annonce.at-oui { border-color: #1c8a4a; }
+.at-annonce.at-oui::before { content: "✔ "; font-weight: 700; }
+.at-annonce.at-non { border-color: #c8321e; }
+.at-annonce.at-non::before { content: "✘ "; font-weight: 700; }
+.md-typeset .at-ecran { font-family: var(--md-code-font-family); font-size: .76rem; background: #10201f; color: #b9f0dc; padding: .6rem .8rem; border-radius: .3rem; min-height: 3.4em; }
+
+/* Tiroir de pièces */
+.at-tiroir { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.2rem, 1fr)); gap: .5rem; margin: .8rem 0; }
+#atelier .at-carte { display: flex; flex-direction: column; align-items: center; gap: .3rem; padding: .5rem; background: #fff; color: #1d2b2a; border: 2px solid var(--trait); font-size: .7rem; line-height: 1.25; }
+#atelier .at-carte:hover, #atelier .at-carte[aria-pressed="true"] { background: #fff7e2; color: #1d2b2a; border-color: #c07f00; }
+.at-carte img { width: 100%; height: 4.2rem; object-fit: contain; }
+.at-fantome { position: fixed; z-index: 99; width: 6rem; transform: translate(-50%, -50%); pointer-events: none; opacity: .85; }
+
+/* Dans le dessin */
+.at-scene text { font-family: inherit; font-size: 19px; font-weight: 700; fill: #1d2b2a; pointer-events: none; }
+.at-scene .at-note { font-size: 18px; font-weight: 600; fill: #55481f; paint-order: stroke; stroke: #ead9ad; stroke-width: 6px; }
+.at-place rect { fill: #ffffff80; stroke: #7b8785; stroke-width: 3; stroke-dasharray: 10 8; }
+.at-place, .at-borne[role], .at-cavalier[role] { cursor: pointer; }
+.at-place.at-aide rect { stroke: #c46a00; stroke-width: 6; fill: #fff3d4; }
+.at-repere { stroke: #1d2b2a; stroke-width: 1.5; opacity: .55; }
+.at-borne rect { fill: #fff; stroke: #55605e; stroke-width: 3; }
+.at-borne.at-aide rect { fill: #ffe3a6; stroke: #c46a00 !important; stroke-width: 6; }
+.at-borne.at-choisie rect { fill: #0f5f5c; stroke: #0f5f5c !important; }
+.at-borne.at-choisie text { fill: #fff; }
+.at-cavalier rect { fill: #111; }
+.at-cible { fill: transparent; stroke: transparent; stroke-width: 5; }
+.at-cavalier.at-aide .at-cible { stroke: #f2b134; }
+.at-scene [role="button"]:focus { outline: none; }
+.at-scene [role="button"]:focus-visible rect, .at-scene [role="button"]:focus-visible .at-cible { stroke: #2c62b8 !important; stroke-width: 7; }
+.at-fil { fill: none; stroke-width: 7; stroke-linecap: round; pointer-events: none; }
+.at-fil-fond { fill: none; stroke: #fff; stroke-width: 11; stroke-linecap: round; opacity: .8; pointer-events: none; }
+.at-fleche { fill: #f2b134; stroke: #1d2b2a; stroke-width: 3; }
+
+/* Panneau : fils, tableau, curseurs */
+.at-pastille { display: inline-block; flex: none; width: .9rem; height: .9rem; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #55605e; margin-right: .4rem; vertical-align: -.15rem; }
+.md-typeset .at-liste { list-style: none; margin: .5rem 0; padding: 0; }
+.md-typeset .at-liste li { display: flex; align-items: center; gap: .3rem; margin: 0; padding: .25rem 0; font-size: .74rem; border-bottom: 1px solid var(--trait); }
+.at-liste li > span:nth-child(2) { flex: 1; }
+#atelier .at-liste button { min-height: 1.8rem; padding: .1rem .5rem; font-size: .68rem; }
+.at-table { width: 100%; border-collapse: collapse; font-size: .76rem; }
+.at-table :is(th, td) { text-align: left; padding: .3rem .4rem .3rem 0; border-bottom: 1px solid var(--trait); }
+.at-curseur { display: block; margin: .5rem 0; font-size: .78rem; }
+.at-curseur input { display: block; width: 100%; height: 1.8rem; accent-color: #0f5f5c; }
+
+@media (max-width: 60em) {
+  .at-corps { grid-template-columns: minmax(0, 1fr); }
+  .at-panneau { position: static; max-height: none; order: -1; padding: 0; }
+  .at-mode { margin-left: 0; }
+  .at-tiroir { grid-auto-flow: column; grid-auto-columns: 7.2rem; grid-template-columns: none; overflow-x: auto; padding-bottom: .4rem; }
+}
+@media (max-width: 44em) {
+  .at-scene svg { width: 42rem; max-width: none; }
+}
+
+/* Photos des pièces */
+.md-typeset .photo-vraie { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0; }
+.md-typeset .photo-vraie figure { flex: 1 1 13rem; max-width: 22rem; margin: 0; display: flex; flex-direction: column; }
+.md-typeset .photo-vraie img { width: 100%; height: 12rem; object-fit: contain; background: #fff; border: 1px solid var(--trait); border-radius: .4rem; box-sizing: border-box; padding: .3rem; }
+.md-typeset .photo-vraie figcaption { max-width: none; margin: .3rem 0 0; font-style: normal; font-size: .74rem; color: inherit; text-align: left; }
+@media print { #atelier { display: none; } }

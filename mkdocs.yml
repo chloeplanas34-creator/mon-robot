@@ -41,8 +41,10 @@ theme:
 
 extra_css:
   - assets/robot.css
+  - assets/atelier.css
 extra_javascript:
   - assets/robot.js
+  - assets/atelier.js
 
 plugins:
   - search:
@@ -72,6 +74,7 @@ markdown_extensions:
 
 nav:
   - Accueil: index.md
+  - Atelier virtuel: atelier.md
   - Avant de commencer:
       - Les pièces à acheter: pieces.md
       - La sécurité: securite.md
@@ -91,6 +94,7 @@ nav:
   - Aller plus loin:
       - Défis bonus: bonus.md
       - Sites utiles: ressources.md
+      - Crédits des photos: credits.md
 
 validation:
   links:

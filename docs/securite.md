@@ -17,6 +17,10 @@ Ce robot fonctionne avec des piles : le risque de choc électrique est très fai
 
 Un fer à souder dépasse 300 °C.
 
+<div class="photo-vraie">
+<figure><img src="../assets/photos/fer-a-souder.webp" alt="Fer à souder jaune rangé dans son support à ressort, avec une éponge" loading="lazy"><figcaption>Le fer rangé dans son support. L'éponge humide sert à nettoyer la pointe.</figcaption></figure>
+</div>
+
 - Pose-le toujours sur son support.
 - Travaille dans une pièce aérée et porte des lunettes.
 - Lave-toi les mains après.

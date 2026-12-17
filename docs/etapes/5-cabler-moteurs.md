@@ -10,6 +10,9 @@ materiel: [robot monté, 6 fils mâle-femelle, fil rouge et fil noir, fiche rond
 
 C'est l'étape la plus longue. Prends ton temps : un fil à la fois.
 
+!!! tip "Entraîne-toi d'abord"
+    Branche ces fils dans l'[atelier virtuel](../atelier.md). Tu verras ce qui se passe si tu te trompes, sans rien abîmer.
+
 !!! danger "Courant coupé, toujours"
     Le boîtier de piles est **vide**, son interrupteur est sur **OFF** et le câble USB est **débranché**.
 
@@ -24,7 +27,9 @@ Sur le module L298N, repère les broches **ENA** et **ENB**. Chacune porte un ca
 
 Il y a un troisième cavalier, près du bornier **12V**. **Laisse-le en place.** Il permet au module de fabriquer ses propres 5 volts.
 
-<div class="photo">Les deux cavaliers à retirer, et celui à garder.</div>
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/l298n.webp" alt="Module L298N vu de dessus : borniers bleus à gauche, à droite et en bas, rangée de broches en bas à droite" loading="lazy"><figcaption>ENA et ENB : les deux cavaliers noirs aux bouts de la rangée de broches, en bas à droite. Celui à garder est juste au-dessus du grand bornier, à gauche.</figcaption></figure>
+</div>
 
 ## 2. Brancher les fils
 
@@ -46,6 +51,11 @@ Appuie sur « Fil suivant » pour voir les fils un par un.
 12. Noir : bornier GND du module → vis − de la fiche ronde.
 13. Noir : fil noir du boîtier de piles → bornier GND du module.
 14. Rouge : fil rouge du boîtier de piles → bornier 12V du module.
+
+<div class="photo-vraie">
+<figure><img src="../../assets/photos/uno-dessus.webp" alt="Carte Arduino Uno vue de dessus" loading="lazy"><figcaption>Les broches 5 à 10 sont en haut de la carte. La prise ronde est en bas à gauche.</figcaption></figure>
+<figure><img src="../../assets/photos/fils.webp" alt="Trois fils mâle-femelle" loading="lazy"><figcaption>La pointe va dans la carte, le trou va sur le module.</figcaption></figure>
+</div>
 
 Tu n'as pas ces couleurs ? Aucun problème. Seuls les points de départ et d'arrivée comptent. Pour les piles, garde quand même rouge = plus (+) et noir = moins (−).
 
