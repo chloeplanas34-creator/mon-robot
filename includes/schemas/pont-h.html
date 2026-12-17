@@ -1,0 +1,17 @@
+<figure class="schema" data-pont="avance">
+<svg viewBox="0 0 640 330" role="img" aria-label="Pont en H : quatre interrupteurs autour d'un moteur. En fermant deux interrupteurs en diagonale, le courant traverse le moteur dans un sens ou dans l'autre.">
+<path d="M170 30H470M170 300H470M170 30V65M170 125V205M170 265V300M470 30V65M470 125V205M470 265V300M170 165H275M365 165H470" fill="none" stroke="#1d2b2a" stroke-width="6"/>
+<path class="courant chemin-avance" d="M320 30H170V165H470V300H320" fill="none" stroke="#f2b134" stroke-width="6" stroke-dasharray="3 17" stroke-linecap="round"/>
+<path class="courant chemin-recule" d="M320 30H470V165H170V300H320" fill="none" stroke="#f2b134" stroke-width="6" stroke-dasharray="3 17" stroke-linecap="round"/>
+<g stroke="#0f6e6a" stroke-width="9" stroke-linecap="round">
+<line class="inter inter-a" x1="170" y1="125" x2="170" y2="65"/><line class="inter inter-d" x1="470" y1="265" x2="470" y2="205"/>
+<line class="inter inter-b" x1="470" y1="125" x2="470" y2="65"/><line class="inter inter-c" x1="170" y1="265" x2="170" y2="205"/>
+</g>
+<circle cx="320" cy="165" r="46" fill="#f2b134" stroke="#1d2b2a" stroke-width="4"/>
+<g class="rotor"><path d="M320 133v64M288 165h64" stroke="#1d2b2a" stroke-width="7" stroke-linecap="round"/><circle cx="320" cy="135" r="8" fill="#c8553d"/></g>
+<text x="320" y="20" text-anchor="middle">Plus (+)</text><text x="320" y="325" text-anchor="middle">Moins (−)</text>
+<text x="135" y="102" text-anchor="end">1</text><text x="505" y="102">2</text><text x="135" y="242" text-anchor="end">3</text><text x="505" y="242">4</text>
+</svg>
+<div class="commandes" role="group" aria-label="Sens du moteur"><button type="button" data-sens="avance" aria-pressed="true">Avancer</button><button type="button" data-sens="stop" aria-pressed="false">Arrêter</button><button type="button" data-sens="recule" aria-pressed="false">Reculer</button></div>
+<figcaption>Interrupteurs 1 et 4 fermés : le moteur avance. Interrupteurs 2 et 3 fermés : il recule.</figcaption>
+</figure>

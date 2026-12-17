@@ -1,0 +1,97 @@
+site_name: Construis ton robot Arduino
+site_url: https://chloeplanas34-creator.github.io/mon-robot/
+site_description: Un guide pas à pas, pour grands débutants, jusqu'à un robot Arduino qui évite les obstacles.
+repo_url: https://github.com/chloeplanas34-creator/mon-robot
+repo_name: mon-robot
+copyright: Textes, schémas et code du site « Construis ton robot Arduino ».
+
+theme:
+  name: material
+  language: fr
+  custom_dir: overrides
+  font: false
+  icon:
+    logo: material/robot-outline
+  favicon: assets/favicon.svg
+  features:
+    - navigation.footer
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+
+extra_css:
+  - assets/robot.css
+extra_javascript:
+  - assets/robot.js
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      title: Sur cette page
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+      auto_append:
+        - includes/bulles.md
+
+nav:
+  - Accueil: index.md
+  - Avant de commencer:
+      - Les pièces à acheter: pieces.md
+      - La sécurité: securite.md
+  - Les 8 étapes:
+      - 1. Comprendre le robot: etapes/1-comprendre.md
+      - 2. Préparer le matériel: etapes/2-preparer.md
+      - 3. Premier programme: etapes/3-premier-programme.md
+      - 4. Monter le châssis: etapes/4-chassis.md
+      - 5. Câbler les moteurs: etapes/5-cabler-moteurs.md
+      - 6. Faire tourner les roues: etapes/6-tester-moteurs.md
+      - 7. Ajouter le capteur: etapes/7-capteur.md
+      - 8. Le robot autonome: etapes/8-robot-autonome.md
+  - Pour t'aider:
+      - Ça ne marche pas: aide.md
+      - Tester en simulation: simulation.md
+      - Glossaire: glossaire.md
+  - Aller plus loin:
+      - Défis bonus: bonus.md
+      - Sites utiles: ressources.md
+
+validation:
+  links:
+    anchors: warn

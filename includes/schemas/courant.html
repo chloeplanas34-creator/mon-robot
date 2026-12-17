@@ -1,0 +1,15 @@
+<figure class="schema" data-circuit="ferme">
+<svg viewBox="0 0 640 270" role="img" aria-label="Un circuit en boucle : une pile, un interrupteur et une lampe. Quand l'interrupteur est fermé, le courant circule et la lampe s'allume.">
+<path d="M130 100V50H280M350 50H510V100M510 170V220H130V170" fill="none" stroke="#1d2b2a" stroke-width="6" stroke-linejoin="round"/>
+<path class="courant" d="M130 100V50H510V220H130V170" fill="none" stroke="#f2b134" stroke-width="6" stroke-dasharray="3 17" stroke-linecap="round"/>
+<line class="levier" x1="280" y1="50" x2="350" y2="50" stroke="#0f6e6a" stroke-width="8" stroke-linecap="round"/>
+<circle cx="280" cy="50" r="7" fill="#0f6e6a"/><circle cx="350" cy="50" r="7" fill="#0f6e6a"/>
+<rect x="105" y="100" width="50" height="70" rx="5" fill="#c8553d"/><rect x="105" y="130" width="50" height="40" rx="5" fill="#1d2b2a"/>
+<text x="130" y="124" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">+</text><text x="130" y="158" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">−</text>
+<circle class="lampe" cx="510" cy="135" r="35" stroke="#1d2b2a" stroke-width="4"/>
+<path d="M486 111l48 48M534 111l-48 48" stroke="#1d2b2a" stroke-width="3"/>
+<text x="92" y="142" text-anchor="end">Pile</text><text x="315" y="95" text-anchor="middle">Interrupteur</text><text x="558" y="142">Lampe</text>
+</svg>
+<div class="commandes"><button type="button" data-circuit-bouton>Ouvrir l'interrupteur</button></div>
+<figcaption>Le courant fait le tour de la boucle. Si la boucle est ouverte, tout s'arrête.</figcaption>
+</figure>

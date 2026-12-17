@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Construis ton robot Arduino",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 200, "left": 0, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "capteur", "top": -40, "left": 40, "attrs": { "distance": "100" } },
+    { "type": "wokwi-led", "id": "gaucheAvance", "top": 0, "left": 340, "attrs": { "color": "green", "label": "G avance" } },
+    { "type": "wokwi-led", "id": "gaucheRecule", "top": 0, "left": 420, "attrs": { "color": "red", "label": "G recule" } },
+    { "type": "wokwi-led", "id": "droiteAvance", "top": 0, "left": 500, "attrs": { "color": "green", "label": "D avance" } },
+    { "type": "wokwi-led", "id": "droiteRecule", "top": 0, "left": 580, "attrs": { "color": "red", "label": "D recule" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 100, "left": 330, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 100, "left": 410, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 100, "left": 490, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r4", "top": 100, "left": 570, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    ["capteur:VCC", "uno:5V", "red", []],
+    ["capteur:GND", "uno:GND.1", "black", []],
+    ["capteur:TRIG", "uno:12", "yellow", []],
+    ["capteur:ECHO", "uno:11", "green", []],
+    ["uno:9", "r1:2", "orange", []],
+    ["uno:8", "r2:2", "green", []],
+    ["uno:7", "r3:2", "blue", []],
+    ["uno:6", "r4:2", "purple", []],
+    ["r1:1", "gaucheAvance:A", "orange", []],
+    ["r2:1", "gaucheRecule:A", "green", []],
+    ["r3:1", "droiteAvance:A", "blue", []],
+    ["r4:1", "droiteRecule:A", "purple", []],
+    ["gaucheAvance:C", "uno:GND.2", "black", []],
+    ["gaucheRecule:C", "uno:GND.2", "black", []],
+    ["droiteAvance:C", "uno:GND.2", "black", []],
+    ["droiteRecule:C", "uno:GND.2", "black", []]
+  ]
+}

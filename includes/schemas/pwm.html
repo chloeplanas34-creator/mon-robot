@@ -1,0 +1,10 @@
+<figure class="schema" data-pwm>
+<svg viewBox="0 0 640 220" role="img" aria-label="Signal PWM : plus le courant reste allumé longtemps à chaque cycle, plus la roue tourne vite.">
+<path d="M40 180H450" stroke="#8b9997" stroke-width="2"/>
+<text x="40" y="45">Allumé</text><text x="40" y="207">Éteint</text>
+<path data-onde d="M40 180V60H104V180H140V60H204V180H240V60H304V180H340V60H404V180H440" fill="none" stroke="#0f6e6a" stroke-width="6" stroke-linejoin="round"/>
+<g data-roue style="--duree:1.2s"><circle cx="550" cy="115" r="58" fill="#1d2b2a"/><circle cx="550" cy="115" r="38" fill="#f2b134"/><path d="M550 80v70M515 115h70" stroke="#1d2b2a" stroke-width="7"/><circle cx="550" cy="71" r="6" fill="#fff"/></g>
+</svg>
+<div class="commandes"><label>Vitesse : <output>160</output> sur 255 <input type="range" min="0" max="255" value="160"></label></div>
+<figcaption>Déplace le curseur : le temps « allumé » change, et la roue suit. C'est un modèle simplifié. Un vrai moteur a besoin d'une valeur minimale pour démarrer.</figcaption>
+</figure>

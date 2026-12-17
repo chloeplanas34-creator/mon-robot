@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page.meta.etape %}
+    {% set n = page.meta.etape %}
+    <section class="entete" aria-label="Résumé de l'étape">
+      <div class="entete__ligne">
+        <strong>Étape {{ n }} sur 8</strong>
+        <button type="button" class="imprimer" data-imprimer>Imprimer ou PDF</button>
+      </div>
+      <div class="progression" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="8" aria-valuenow="{{ n }}">
+        <span style="width: {{ n * 12.5 }}%"></span>
+      </div>
+      <dl>
+        <div><dt>Objectif</dt><dd>{{ page.meta.objectif }}</dd></div>
+        <div><dt>Durée</dt><dd>{{ page.meta.duree }}</dd></div>
+        <div><dt>Difficulté</dt><dd><span aria-hidden="true">{{ "★" * page.meta.difficulte }}{{ "☆" * (3 - page.meta.difficulte) }}</span> {{ page.meta.difficulte }} sur 3</dd></div>
+        <div><dt>Matériel</dt><dd>{{ page.meta.materiel | join(", ") }}</dd></div>
+      </dl>
+    </section>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
