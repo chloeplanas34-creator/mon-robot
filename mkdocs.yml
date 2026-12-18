@@ -47,6 +47,7 @@ extra_javascript:
   - assets/robot.js
   - assets/atelier.js
   - assets/laboratoire.js
+  - assets/labo-projets.js
 
 plugins:
   - search:
@@ -102,6 +103,12 @@ nav:
       - DailyBot, le découvrir: laboratoire/dailybot.md
       - DailyBot, les composants: laboratoire/dailybot-composants.md
       - DailyBot, le fabriquer: laboratoire/dailybot-fabrication.md
+      - FocusBot, le découvrir: laboratoire/focusbot.md
+      - FocusBot, les composants: laboratoire/focusbot-composants.md
+      - FocusBot, le fabriquer: laboratoire/focusbot-fabrication.md
+      - GreenBot, le découvrir: laboratoire/greenbot.md
+      - GreenBot, les composants: laboratoire/greenbot-composants.md
+      - GreenBot, le fabriquer: laboratoire/greenbot-fabrication.md
 
 validation:
   links:

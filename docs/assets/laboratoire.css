@@ -54,3 +54,81 @@
 
 /* Boutons secondaires lisibles en mode sombre */
 [data-md-color-scheme="slate"] .md-typeset .lb-lien:not(:hover, :focus) { color: #6fd3cb; border-color: #6fd3cb; }
+
+/* ===== Le catalogue de projets ===== */
+.lb-filtres { margin: 1.2rem 0 .6rem; padding: .8rem 1rem; background: var(--panneau); border: 1px solid var(--trait); border-radius: .4rem; }
+.lb-filtres[hidden], .lb-carte[hidden], [data-lb-vide][hidden] { display: none; }
+.lb-filtres .lb-groupe { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .3rem 0; }
+.lb-filtres .lb-groupe > span { min-width: 6.5rem; font-size: .76rem; font-weight: 700; }
+.lb-filtres button, .lb-sim button { font: inherit; font-size: .76rem; font-weight: 600; min-height: 2.2rem; padding: .3rem .85rem; border-radius: 2rem; border: 1px solid #0f5f5c; background: #fff; color: #0b4a47; cursor: pointer; }
+.lb-sim button { border-radius: .3rem; }
+.lb-filtres button:hover, .lb-filtres button[aria-pressed="true"], .lb-sim button:hover:not(:disabled), .lb-sim button.lb-fort { background: #0f5f5c; color: #fff; }
+.lb-sim button:disabled { opacity: .5; cursor: not-allowed; }
+.lb-filtres button:focus-visible, .lb-sim :is(button, input, select, summary, textarea):focus-visible, .lb-carte a:focus-visible { outline: 3px solid #f2b134; outline-offset: 2px; }
+.lb-compte-filtre { margin: .4rem 0 0; font-size: .74rem; }
+
+.lb-catalogue { display: grid; grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr)); gap: 1.2rem; margin: 1rem 0 1.6rem; }
+.lb-carte { display: flex; flex-direction: column; background: var(--panneau); border: 1px solid var(--trait); border-radius: .5rem; overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+.lb-carte:hover, .lb-carte:focus-within { transform: translateY(-3px); box-shadow: 0 .4rem 1rem #0003; }
+.lb-carte > .lb-robot { background: #f7f5ee; padding: .8rem 1.2rem; border-bottom: 1px solid var(--trait); max-height: 15rem; }
+.lb-carte-corps { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.1rem 1.2rem; }
+.md-typeset .lb-carte-corps h2 { margin: .2rem 0 .3rem; font-size: 1.2rem; }
+.lb-carte-corps p { margin: .3rem 0; }
+.lb-etiquette { align-self: flex-start; padding: .1rem .6rem; font-size: .68rem; font-weight: 700; color: #1d2b2a; background: #f2b134; border-radius: 1rem; }
+.md-typeset ul.lb-puces:not([hidden]) { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: .6rem 0 !important; padding: 0; }
+.md-typeset ul.lb-puces li { margin: 0 !important; padding: .15rem .6rem; font-size: .72rem; border: 1px solid var(--trait); border-radius: 1rem; background: var(--md-default-bg-color); }
+.lb-carte-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; padding-top: .6rem; }
+.lb-carte-actions .md-button { margin: 0; }
+.lb-vide { padding: 1rem; text-align: center; border: 2px dashed var(--trait); border-radius: .4rem; }
+
+/* La fiche d'un projet */
+.lb-fiche { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.4fr; gap: 1.4rem; align-items: center; margin: 1.2rem 0; padding: 1.2rem; background: var(--panneau); border: 1px solid var(--trait); border-radius: .5rem; }
+.lb-fiche > .lb-robot { background: #f7f5ee; border-radius: .4rem; }
+.md-typeset .lb-fiche p { margin: .3rem 0; }
+.lb-chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .6rem; margin: .8rem 0; }
+.lb-chiffres div { padding: .5rem .7rem; background: var(--md-default-bg-color); border: 1px solid var(--trait); border-radius: .3rem; }
+.lb-chiffres dt { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .8; }
+.lb-chiffres dd { margin: 0; font-size: .86rem; font-weight: 700; }
+.lb-chiffres dd small { display: block; font-weight: 400; font-size: .7rem; }
+.md-typeset .lb-mission { margin: 1rem 0; padding: .9rem 1.1rem; font-size: .95rem; border-left: .3rem solid #0f6e6a; background: var(--panneau); border-radius: .3rem; }
+.md-typeset ol.lb-parcours:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; list-style: none; counter-reset: lb-etape; margin: 1rem 0 !important; padding: 0; }
+.md-typeset ol.lb-parcours li { counter-increment: lb-etape; position: relative; margin: 0 !important; padding: 2.6rem .9rem .9rem; background: var(--panneau); border: 1px solid var(--trait); border-radius: .4rem; }
+.md-typeset ol.lb-parcours li::before { content: counter(lb-etape); position: absolute; top: .7rem; left: .9rem; display: grid; place-items: center; width: 1.7rem; height: 1.7rem; font-weight: 750; color: #fff; background: #0f6e6a; border-radius: 50%; }
+.lb-parcours strong { display: block; }
+.lb-parcours small { display: block; margin-top: .3rem; opacity: .85; }
+.md-typeset table.lb-comparatif { display: table; width: 100%; }
+
+/* Les simulations de FocusBot et de GreenBot */
+.lb-sim { margin: 1rem 0 2rem; scroll-margin-top: 3rem; }
+.lb-sim .lb-scene { color: #1d2b2a; }
+.lb-sim .lb-lumieres { display: flex; justify-content: center; gap: 1.4rem; margin: .2rem 0 .8rem; }
+.lb-led { width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 3px solid #1d2b2a; opacity: .3; }
+.lb-led.lb-verte { background: #3cb04a; }
+.lb-led.lb-bleue { background: #7ec8f2; }
+.lb-led.lb-jaune { background: #f2b134; }
+.lb-led.lb-rouge { background: #e0503c; }
+.lb-led.lb-allume { opacity: 1; box-shadow: 0 0 .9rem .25rem currentColor; }
+.lb-led.lb-verte.lb-allume { color: #3cb04a; }
+.lb-led.lb-bleue.lb-allume { color: #4aa8e8; }
+.lb-led.lb-jaune.lb-allume { color: #f2b134; }
+.lb-led.lb-rouge.lb-allume { color: #e0503c; }
+#focusbot[data-etat="rappel"] .lb-led.lb-rouge { animation: lb-cligne .9s steps(2, jump-none) infinite; }
+.lb-ecran { margin: 0 auto; padding: .7rem .8rem; max-width: 22rem; background: #bfe36b; border: .4rem solid #1d2b2a; border-radius: .4rem; font-family: Consolas, "Roboto Mono", Menlo, monospace; font-size: clamp(.85rem, 4.2vw, 1.4rem); font-weight: 700; line-height: 1.5; color: #1b3310; white-space: pre; overflow: hidden; }
+.lb-barre { max-width: 22rem; height: .9rem; margin: .7rem auto 0; background: #fff; border: 3px solid #1d2b2a; border-radius: .6rem; overflow: hidden; }
+.lb-barre span { display: block; height: 100%; background: #3cb04a; }
+.lb-sim :is(input:not([type="checkbox"], [type="range"]), select, textarea) { box-sizing: border-box; width: 100%; min-height: 2.2rem; padding: .3rem .5rem; font: inherit; font-size: .8rem; color: #1d2b2a; background: #fff; border: 1px solid #7b8785; border-radius: .2rem; color-scheme: light; }
+.lb-sim input[type="range"] { width: 100%; accent-color: #0f6e6a; }
+.lb-sim label { display: block; margin: .5rem 0; font-size: .76rem; font-weight: 600; }
+.lb-sim textarea { font-family: var(--md-code-font-family, monospace); font-size: .68rem; line-height: 1.5; height: 15rem; white-space: pre; background: #10201f; color: #d9f5ea; }
+.lb-sim .lb-reglages label { margin: 0; }
+.lb-sim .lb-ligne { justify-content: flex-start; }
+.lb-sim .lb-scene .lb-ligne { justify-content: center; }
+.md-typeset .lb-sim .lb-journee li b { min-width: 1.2rem; }
+.lb-editeur { margin-top: 1.2rem; }
+.lb-astuce { font-size: .74rem; opacity: .9; }
+.lb-schema-pieces { max-width: 20rem; margin: 1rem 0; }
+.lb-schema-pieces svg { width: 100%; height: auto; background: #f7f5ee; border-radius: .4rem; }
+
+@media screen and (max-width: 60em) { .lb-fiche { grid-template-columns: minmax(0, 1fr); } .lb-carte > .lb-robot { max-height: 13rem; } }
+@media (prefers-reduced-motion: reduce) { .lb-carte { transition: none; } .lb-carte:hover { transform: none; } .lb-led { animation: none !important; } }
+@media print { .lb-sim button, .lb-filtres { display: none; } }
